@@ -83,7 +83,7 @@
     <text x="778" y="100" fill="#C084FC">const <tspan fill="#38BDF8">engineer</tspan> <tspan fill="#94A3B8">= {</tspan></text>
     <text x="778" y="124" fill="#94A3B8">  degree: <tspan fill="#86EFAC">"BSc (Hons) IT @ SLIIT"</tspan>,</text>
     <text x="778" y="148" fill="#94A3B8">  focus:  <tspan fill="#FDE68A">["Full-Stack", "Cloud"]</tspan>,</text>
-    <text x="778" y="172" fill="#94A3B8">  award:  <tspan fill="#86EFAC">"Yarl Geek '23 Winner"</tspan>,</text>
+    <text x="778" y="172" fill="#94A3B8">  award:  <tspan fill="#86EFAC">"Yarl Geek '16 Winner"</tspan>,</text>
     <text x="778" y="196" fill="#94A3B8">  stack:  <tspan fill="#FDE68A">["TS", "React", "NestJS"]</tspan>,</text>
     <text x="778" y="220" fill="#94A3B8">  status: <tspan fill="#5EEAD4">"Ready to build &amp; ship"</tspan></text>
     <text x="778" y="244" fill="#94A3B8">};</text>

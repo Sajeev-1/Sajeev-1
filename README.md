@@ -17,7 +17,7 @@
   <a href="https://github.com/Sajeev-1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Yarl_Geek_Challenge_'23-1st_Place_Winner-D97706?style=for-the-badge" alt="Yarl Geek Challenge 2023 Winner" />
+  <img src="https://img.shields.io/badge/Yarl_Geek_Challenge_'16-1st_Place_Winner-D97706?style=for-the-badge" alt="Yarl Geek Challenge 2016 Winner" />
 </div>
 
 ---
@@ -28,7 +28,7 @@ I'm a **Software Engineering Undergraduate** pursuing a **BSc (Hons) in Informat
 
 - **Building end-to-end systems:** From NestJS monorepo ERPs with double-entry accounting and RBAC to multi-view React task platforms and Next.js SSR cloud apps.
 - **Engineering focus:** Strong foundations in OOP, Data Structures & Algorithms, MVC architecture, RESTful API design, and automated testing.
-- **Award-winning builder:** **1st Place & Winner** at **Yarl Geek Challenge Junior (2023)** organized by Yarl IT Hub.
+- **Award-winning builder:** **1st Place & Winner** at **Yarl Geek Challenge Junior (2016)** organized by Yarl IT Hub.
 - **Open to opportunities:** Seeking **Software Engineering Internship** roles where I can contribute to production codebases and grow with a strong engineering team.
 
 ---
@@ -123,7 +123,7 @@ I'm a **Software Engineering Undergraduate** pursuing a **BSc (Hons) in Informat
 | Milestone | Institution / Organizer | Period |
 | :--- | :--- | :--- |
 | **BSc (Hons) in Information Technology** *(Specializing in IT)* | Sri Lanka Institute of Information Technology (SLIIT), Colombo | `2023 – Present` |
-| **First Place & Winner — Yarl Geek Challenge Junior** | Yarl IT Hub | `2023` |
+| **First Place & Winner — Yarl Geek Challenge Junior** | Yarl IT Hub | `2016` |
 | **Diploma in English** | IDM Nations Campus, Vavuniya | `Sep 2022` |
 | **G.C.E (A/L) Physical Science Stream & G.C.E (O/L)** | Vavuniya Tamil Madhya Maha Vidyalayam | `Aug 2019` |
 
